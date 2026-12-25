@@ -2,7 +2,7 @@
 
 **Name:** Ahmed Vida  
 **Student ID:** 22480524  
-**Public repository:** `https://github.com/<your-GitHub-username>/dcit201-assignment1-java-22480524` (replace this placeholder after creating the public repository)
+**Public repository:**https://github.com/AhmedVida/dcit201-assignment1-java-22480524
 
 ## Running the questions
 
